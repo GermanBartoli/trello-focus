@@ -5,7 +5,7 @@
 <p align="center"><strong>Registrá tiempo y sesiones de concentración en tus tarjetas, con una web y una extensión independientes.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/trello-focus/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/trello-focus?label=versión&amp;style=flat-square&amp;color=126bb2" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/trello-focus/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/trello-focus?label=versi%C3%B3n&amp;style=flat-square&amp;color=126bb2" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Chrome%20MV3-126bb2?style=flat-square" alt="Proyecto · Chrome MV3" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Sesiones%20de%20foco-126bb2?style=flat-square" alt="Función · Sesiones de foco" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Registro%20de%20tiempo-126bb2?style=flat-square" alt="Función · Registro de tiempo" />
