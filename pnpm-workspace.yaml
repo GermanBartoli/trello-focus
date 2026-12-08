@@ -15,6 +15,6 @@ minimumReleaseAgeExclude:
   - '@rolldown/binding-win32-arm64-msvc@1.2.18'
   - '@rolldown/binding-win32-x64-msvc@1.2.18'
   - rolldown@1.2.18
-  - vite@8.3.7
+  - vite@8.3.7 || 8.4.2
   - '@types/chrome@0.3.8'
   - '@types/react@19.3.1 || 19.3.3'
