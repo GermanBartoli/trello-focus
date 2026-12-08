@@ -1,11 +1,25 @@
-# Trello Focus
+<p align="center"><img src="public/icon.png" alt="Trello Focus" width="104" /></p>
 
-**Registrá tiempo y sesiones de concentración en tus tarjetas, con una web y una extensión independientes.**
+<h1 align="center">Trello Focus</h1>
 
-[![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/trello-focus)
-[![Verificaciones](https://github.com/GermanBartoli/trello-focus/actions/workflows/verificar.yml/badge.svg)](https://github.com/GermanBartoli/trello-focus/actions/workflows/verificar.yml)
+<p align="center"><strong>Registrá tiempo y sesiones de concentración en tus tarjetas, con una web y una extensión independientes.</strong></p>
 
-[Abrir en Cloudflare](https://trello-focus.pages.dev/) · [Descargas](https://github.com/GermanBartoli/trello-focus/releases) · [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
+<p align="center">
+  <a href="https://github.com/GermanBartoli/trello-focus/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/trello-focus?label=versión&amp;style=flat-square&amp;color=126bb2" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Chrome%20MV3-126bb2?style=flat-square" alt="Proyecto · Chrome MV3" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Sesiones%20de%20foco-126bb2?style=flat-square" alt="Función · Sesiones de foco" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Registro%20de%20tiempo-126bb2?style=flat-square" alt="Función · Registro de tiempo" />
+  <a href="https://github.com/GermanBartoli/trello-focus"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
+  <a href="https://github.com/GermanBartoli/trello-focus/actions/workflows/verificar.yml"><img src="https://github.com/GermanBartoli/trello-focus/actions/workflows/verificar.yml/badge.svg" alt="Verificaciones" /></a>
+</p>
+
+<p align="center">
+  <a href="https://trello-focus.pages.dev/">Abrir en Cloudflare</a> ·
+  <a href="https://github.com/GermanBartoli/trello-focus/releases">Descargas</a> ·
+  <a href="#primeros-pasos">Empezar</a> ·
+  <a href="#mapa-del-repositorio">Mapa del repositorio</a> ·
+  <a href="#autoría-de-esta-documentación">Autoría</a>
+</p>
 
 ![Vista del proyecto: Trello Focus](docs/images/vista-actual.jpg)
 
