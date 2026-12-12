@@ -20,7 +20,9 @@ minimumReleaseAgeExclude:
   - '@types/chrome@0.3.8'
   - '@types/react@19.3.1 || 19.3.3'
   - '@rolldown/binding-wasm32-wasi@1.5.0'
+  - postcss@8.5.35
 overrides:
+  postcss: 8.5.35
   "vite>rolldown": 1.5.0
   "@oxc-project/types": 0.162.0
   nanoid: 6.0.2
