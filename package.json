@@ -15,10 +15,10 @@
   },
   "devDependencies": {
     "@types/chrome": "^0.3.10",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.3"
   },
   "packageManager": "pnpm@12.29.0"
 }
