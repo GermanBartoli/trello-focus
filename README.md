@@ -196,4 +196,4 @@ Los commits de esta revisión incluyen `Co-authored-by: Codex <noreply@openai.co
 
 ## Publicación en Cloudflare
 
-GitHub Actions publica el sitio en Workers con Static Assets. Pages conserva la dirección https://trello-focus.pages.dev/ y reenvía las solicitudes al Worker privado mediante un enlace de servicio. No hay redirección ni un segundo dominio público.
+GitHub Actions publica el sitio en Workers con Static Assets. Pages conserva la dirección https://trello-focus.pages.dev/ y reenvía el HTML y la API al Worker privado mediante un enlace de servicio. El paso de preparación copia los recursos públicos sin modificarlos y excluye esas rutas de la función de Pages para ahorrar cuota. No hay redirección ni un segundo dominio público.

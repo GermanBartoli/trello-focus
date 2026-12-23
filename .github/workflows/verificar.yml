@@ -30,6 +30,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
+          node enlace/preparar.mjs
           npx --yes wrangler@4.177.0 deploy
           npx --yes wrangler@4.177.0 pages deploy --cwd enlace --branch main --commit-hash "$GITHUB_SHA"
 
