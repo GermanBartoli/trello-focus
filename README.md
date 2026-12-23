@@ -110,7 +110,7 @@ pnpm run dev
 
 Las pruebas automatizadas cubren duración, pausa, validación, deduplicación, actualización del mismo comentario, reintentos de red, creación incierta, conflictos de edición, sesión única y control de mensajes desde Trello. Usan la lógica real y el worker compilado con API/Chrome simulados; no sustituyen una prueba con cuenta real autorizada.
 
-El flujo de GitHub Actions compila, ejecuta pruebas y adjunta la carpeta instalable en cada push. La web se compila con `pnpm run build:web` en `dist-web`; GitHub Actions publica esta carpeta en Cloudflare Pages al recibir cambios en `main`, después del build y las pruebas. `scripts/deploy-web.mjs` utiliza la API oficial con secretos de Actions; no requiere credenciales en el código.
+El flujo de GitHub Actions compila, ejecuta pruebas y adjunta la carpeta instalable en cada push. La web se compila con `pnpm run build:web` en `dist-web`; GitHub Actions publica esta carpeta con Workers después de las verificaciones.
 
 ## Historial y navegación
 
@@ -193,3 +193,7 @@ Los commits de esta revisión incluyen `Co-authored-by: Codex <noreply@openai.co
 ## Guías y comunidad
 
 [Guía de uso](GUIA_DE_USO.md) · [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) · [Cómo colaborar](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md)
+
+## Publicación en Cloudflare
+
+GitHub Actions publica el sitio en Workers con Static Assets. Pages conserva la dirección https://trello-focus.pages.dev/ y reenvía las solicitudes al Worker privado mediante un enlace de servicio. No hay redirección ni un segundo dominio público.
