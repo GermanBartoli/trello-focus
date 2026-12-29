@@ -7,6 +7,7 @@ singleQuote = true
 maxWarnings = 0
 
 [test]
+coverageThreshold = { lines = 1.0, functions = 1.0 }
 coverageReporter = ["text", "lcov"]
 # Las recargas de la prueba web generan URL de datos con el paquete completo.
 coveragePathIgnorePatterns = ["data:*/**", "dist/**"]

@@ -101,7 +101,7 @@ El script de la tarjeta recibe solamente la configuración mínima y envía acci
 - `pnpm run check` comprueba los tipos con Bun. La compilación conserva la validación con `tsc`.
 - `pnpm run fmt:check` revisa sin escribir los archivos JavaScript y TypeScript nuevos o modificados respecto de `HEAD`.
 - `pnpm run fmt` aplica el formato a esos archivos completos con finales CRLF. Revisá el diff antes de agregarlos al commit.
-- `pnpm run cobertura` ejecuta las pruebas y muestra la cobertura de líneas y funciones de los módulos cargados. Guarda el informe local en `coverage/lcov.info`. Excluye el paquete compilado y las URL de datos que genera la prueba web.
+- `pnpm run cobertura` ejecuta las pruebas y exige un 100 % de cobertura de líneas y funciones en los módulos medidos por Bun. Los archivos que las pruebas no cargan quedan fuera de ese porcentaje. Guarda el informe local en `coverage/lcov.info`. Excluye el paquete compilado y las URL de datos que genera la prueba web.
 - `pnpm run verificar` ejecuta en paralelo el análisis, la validación de tipos y las pruebas con cobertura. Ejecutá primero `pnpm run build` para generar la extensión que usan las pruebas.
 
 En una copia nueva sin otros hooks, ejecutá `git config --local core.hooksPath .githooks` una vez. Antes de cada commit, Git revisa el código y el formato de los archivos preparados sin modificarlos. Si ya tenés hooks, integrá `.githooks/pre-commit` en el flujo existente.
