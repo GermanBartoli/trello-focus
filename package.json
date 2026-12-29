@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && node scripts/build.mjs",
+    "lint": "bun lint --no-script",
+    "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}\"",
+    "fmt:check": "bun run fmt --check",
+    "check": "bun check --no-script",
     "test": "bun test --isolate --no-env-file --no-install ./tests/",
     "test:node": "node --experimental-strip-types --test tests/*.test.ts",
     "build:web": "tsc --noEmit && node scripts/build-web.mjs"
