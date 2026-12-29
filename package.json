@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && node scripts/build.mjs",
-    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test": "bun test --isolate --no-env-file --no-install ./tests/",
+    "test:node": "node --experimental-strip-types --test tests/*.test.ts",
     "build:web": "tsc --noEmit && node scripts/build-web.mjs"
   },
   "dependencies": {

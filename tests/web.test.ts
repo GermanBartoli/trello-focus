@@ -23,8 +23,8 @@ test('Web independiente: credenciales aisladas, persistencia y cargas serializad
  };
  try{
   const result:any=await build({configFile:false,publicDir:false,logLevel:'silent',build:{write:false,lib:{entry:'src/webRuntime.ts',formats:['es'],fileName:'web-test'},rollupOptions:{output:{inlineDynamicImports:true}}}});
-  const url='data:text/javascript;base64,'+Buffer.from(result[0].output[0].code).toString('base64');
-  const runtime=await import(url);
+  const cargarModulo=(sufijo='')=>import('data:text/javascript;base64,'+Buffer.from(result[0].output[0].code+sufijo).toString('base64'));
+  const runtime=await cargarModulo();
   assert.equal((globalThis as any).chrome,undefined);
   let liberar!:()=>void;
   lock=new Promise<void>(resolve=>{liberar=resolve;});
@@ -41,7 +41,9 @@ test('Web independiente: credenciales aisladas, persistencia y cargas serializad
   assert.equal(state.entries.length,2);assert.equal(state.minutes,35);assert.equal(state.manualMinutes,45);
   assert.match(remote.data.text,/40 min/);assert.equal(state.credentialsStored,true);assert.equal(state.credentials,undefined);
   assert.ok([...memory.keys()].every(key=>key.startsWith('trello-focus-web:')));
-  const reloaded=await import(url+'#recarga');
+  // Cambiar la URL sin agregar un fragmento permite recargar el módulo también en Bun.
+  const reloaded=await cargarModulo('\n// recarga');
+  assert.notEqual(reloaded,runtime);
   assert.equal((await reloaded.webRequest('STATE')).entries.length,2);
   await reloaded.webRequest('START',{cardId});
   const stored=JSON.parse(memory.get('trello-focus-web:state')!);stored.session.end=Date.now()-120000;memory.set('trello-focus-web:state',JSON.stringify(stored));
