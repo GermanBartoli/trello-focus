@@ -2,3 +2,11 @@
 endOfLine = "crlf"
 printWidth = 100
 singleQuote = true
+
+[lint]
+maxWarnings = 0
+
+[test]
+coverageReporter = ["text", "lcov"]
+# Las recargas de la prueba web generan URL de datos con el paquete completo.
+coveragePathIgnorePatterns = ["data:*/**", "dist/**"]

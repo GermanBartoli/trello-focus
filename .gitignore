@@ -6,3 +6,4 @@ release/
 
 dist-web/
 .wrangler/
+/coverage/
