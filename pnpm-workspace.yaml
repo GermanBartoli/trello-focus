@@ -47,5 +47,5 @@ minimumReleaseAgeExclude:
 overrides:
   postcss: 8.5.35
   "vite>rolldown": 1.6.0
-  "@oxc-project/types": 0.164.0
+  "@oxc-project/types": 0.165.1
   nanoid: 6.0.2
